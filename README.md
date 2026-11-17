@@ -111,6 +111,12 @@ Full details: [docs/routing-changes-detailed.md](docs/routing-changes-detailed.m
 - `server/` – FastAPI application and agents
 - `web/` – Next.js app
 - `server/data/` – runtime data (ignored by git)
+- `routing_eval/` – offline routing evaluation harness (not used by the running app)
+- `tests/` – offline pytest suite and opt-in live comparison tools
+- `scripts/` – eval setup helpers
+- `docs/` – write-ups and committed evaluation data
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for a diagram, what each folder does, the main request flows, and a glossary.
 
 ## License
 MIT — see [LICENSE](LICENSE).
